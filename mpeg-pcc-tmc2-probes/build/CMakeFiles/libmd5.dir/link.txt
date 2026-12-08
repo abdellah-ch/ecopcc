@@ -1,0 +1,2 @@
+/usr/bin/ar qc /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/lib/liblibmd5.a "CMakeFiles/libmd5.dir/dependencies/HM-16.20+SCM-8.8/source/Lib/libmd5/libmd5.c.o"
+/usr/bin/ranlib /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/lib/liblibmd5.a

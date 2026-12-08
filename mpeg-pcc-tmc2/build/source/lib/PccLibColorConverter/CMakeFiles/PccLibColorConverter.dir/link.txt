@@ -1,0 +1,2 @@
+/usr/bin/ar qc /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2/lib/libPccLibColorConverter.a CMakeFiles/PccLibColorConverter.dir/source/PCCHDRToolsAppColorConverter.cpp.o CMakeFiles/PccLibColorConverter.dir/source/PCCHDRToolsLibColorConverter.cpp.o CMakeFiles/PccLibColorConverter.dir/source/PCCHDRToolsLibColorConverterImpl.cpp.o CMakeFiles/PccLibColorConverter.dir/source/PCCInternalColorConverter.cpp.o
+/usr/bin/ranlib /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2/lib/libPccLibColorConverter.a

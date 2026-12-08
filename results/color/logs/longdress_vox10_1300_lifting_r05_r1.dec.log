@@ -1,0 +1,27 @@
+MPEG PCC tmc3 version release-v23.0-rc2-0-ga3d15c5
++ Effective configuration parameters
+    mode                  : 1
+    firstFrameNum         : 0
+    frameCount            : 1
+    reconstructedDataPath : "/home/abdellahchotta/ecopcc/results/color/recon/longdress_vox10_1300_lifting_r05_r1.ply"
+    uncompressedDataPath  : ""
+    compressedStreamPath  : "/home/abdellahchotta/ecopcc/results/color/streams/longdress_vox10_1300_lifting_r05_r1.bin"
+    postRecolorPath       : ""
+    preInvScalePath       : ""
+    convertPlyColourspace : 1
+    outputBinaryPly       : 1
+    outputUnitLength      : 1
+    outputScaling         : 1 (External)
+    outputPrecisionBits   : -1
+    skipOctreeLayers : 0
+    decodeMaxPoints  : 0
+
+positions bitstream size 79970 B
+positions processing time (user): 0.726 s
+
+colors bitstream size 179011 B
+colors processing time (user): 2.776 s
+
+Total bitstream size 259040 B
+Processing time (wall): 3.846 s
+Processing time (user): 3.589 s

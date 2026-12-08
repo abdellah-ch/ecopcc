@@ -1,0 +1,11 @@
+#define __TBB_VERSION_STRINGS(N) \
+#N": BUILD_HOST         Linux" ENDL \
+#N": BUILD_OS           Linux-7.0.0-43-generic" ENDL \
+#N": BUILD_KERNEL       7.0.0-43-generic" ENDL \
+#N": BUILD_GCC          GNU" ENDL \
+#N": BUILD_LIBC         Unknown" ENDL \
+#N": BUILD_LD           Unknown" ENDL \
+#N": BUILD_TARGET       Unknown" ENDL \
+#N": BUILD_COMMAND      Unknown" ENDL
+
+#define __TBB_DATETIME "Sun, 08 Nov 2026 17:52:12 +0000"

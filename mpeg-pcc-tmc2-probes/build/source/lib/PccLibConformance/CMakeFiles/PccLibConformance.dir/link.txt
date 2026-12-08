@@ -1,0 +1,2 @@
+/usr/bin/ar qc /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/lib/libPccLibConformance.a CMakeFiles/PccLibConformance.dir/source/PCCConfigurationFileParser.cpp.o CMakeFiles/PccLibConformance.dir/source/PCCConformance.cpp.o CMakeFiles/PccLibConformance.dir/source/PCCConformanceParameters.cpp.o
+/usr/bin/ranlib /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/lib/libPccLibConformance.a

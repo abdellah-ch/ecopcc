@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-dmetric/build/Release/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

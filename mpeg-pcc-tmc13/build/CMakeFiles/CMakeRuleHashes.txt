@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+aa10882b8ce0a5f345ddacc1f79f3ce8 tmc3/CMakeFiles/genversion
+781d552d03a34cd736f0be8150d1ed18 tmc3/version.cpp

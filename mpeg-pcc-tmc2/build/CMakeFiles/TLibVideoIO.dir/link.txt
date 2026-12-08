@@ -1,0 +1,2 @@
+/usr/bin/ar qc /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2/lib/libTLibVideoIO.a "CMakeFiles/TLibVideoIO.dir/dependencies/HM-16.20+SCM-8.8/source/Lib/TLibVideoIO/TVideoIOYuv.cpp.o"
+/usr/bin/ranlib /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2/lib/libTLibVideoIO.a

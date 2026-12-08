@@ -1,0 +1,2 @@
+/usr/bin/ar qc /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2/lib/libPccLibBitstreamCommon.a CMakeFiles/PccLibBitstreamCommon.dir/__/__/__/dependencies/libmd5/libmd5.c.o CMakeFiles/PccLibBitstreamCommon.dir/source/PCCBitstream.cpp.o CMakeFiles/PccLibBitstreamCommon.dir/source/PCCHighLevelSyntax.cpp.o CMakeFiles/PccLibBitstreamCommon.dir/source/PCCVideoBitstream.cpp.o
+/usr/bin/ranlib /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2/lib/libPccLibBitstreamCommon.a

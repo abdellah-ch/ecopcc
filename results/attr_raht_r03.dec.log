@@ -1,0 +1,27 @@
+MPEG PCC tmc3 version release-v23.0-rc2-0-ga3d15c5
++ Effective configuration parameters
+    mode                  : 1
+    firstFrameNum         : 0
+    frameCount            : 1
+    reconstructedDataPath : "results/attr_raht_r03_rec.ply"
+    uncompressedDataPath  : ""
+    compressedStreamPath  : "results/attr_raht_r03.bin"
+    postRecolorPath       : ""
+    preInvScalePath       : ""
+    convertPlyColourspace : 1
+    outputBinaryPly       : 1
+    outputUnitLength      : 1
+    outputScaling         : 1 (External)
+    outputPrecisionBits   : -1
+    skipOctreeLayers : 0
+    decodeMaxPoints  : 0
+
+positions bitstream size 79970 B
+positions processing time (user): 0.743 s
+
+colors bitstream size 23340 B
+colors processing time (user): 2.085 s
+
+Total bitstream size 103370 B
+Processing time (wall): 3.221 s
+Processing time (user): 2.913 s

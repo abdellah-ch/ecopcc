@@ -1,0 +1,6 @@
+content,frame,config,rep,orig_points,geom_bytes,color_bytes,total_bytes,total_bpp,ratio_vs_raw54,enc_s,dec_s,enc_j,dec_j,idle_w,enc_maxrss_kb,dec_maxrss_kb
+longdress,1300,raht_none_predt_lossless,1,857966,79970,1239081,1319119,12.3,4.39,11.62,9.76,198.243,168.359,4.701,213188,190696
+longdress,1300,raht_none_predt_lossless,2,857966,79970,1239081,1319119,12.3,4.39,11.61,9.78,203.613,170.21,4.701,213020,190796
+longdress,1300,raht_none_predt_lossless,3,857966,79970,1239081,1319119,12.3,4.39,11.63,9.77,202.157,165.996,4.701,213004,190920
+longdress,1300,raht_none_predt_lossless,4,857966,79970,1239081,1319119,12.3,4.39,11.72,9.83,202.108,168.844,4.701,213144,190648
+longdress,1300,raht_none_predt_lossless,5,857966,79970,1239081,1319119,12.3,4.39,11.65,9.76,196.065,162.169,4.701,213076,190664

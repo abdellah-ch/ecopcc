@@ -1,0 +1,31 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/dependencies/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/dependencies/tbb/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/dependencies/PccLibHevcParser/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/dependencies/PccLibAvcParser/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/lib/PccLibVideoDecoder/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/lib/PccLibVideoEncoder/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/lib/PccLibColorConverter/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/lib/PccLibBitstreamCommon/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/lib/PccLibBitstreamWriter/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/lib/PccLibBitstreamReader/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/lib/PccLibCommon/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/lib/PccLibDecoder/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/lib/PccLibEncoder/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/lib/PccLibMetrics/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/lib/PccLibConformance/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/app/PccAppParser/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/app/PccAppEncoder/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/app/PccAppDecoder/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/app/PccAppMetrics/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/app/PccAppConformance/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/app/PccAppVideoEncoder/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/app/PccAppVideoDecoder/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/app/PccAppColorConverter/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/build/source/app/PccAppNormalGenerator/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

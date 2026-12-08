@@ -1,0 +1,2 @@
+/usr/bin/ar qc /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2/lib/libPccLibBitstreamWriter.a CMakeFiles/PccLibBitstreamWriter.dir/source/PCCBitstreamWriter.cpp.o
+/usr/bin/ranlib /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2/lib/libPccLibBitstreamWriter.a

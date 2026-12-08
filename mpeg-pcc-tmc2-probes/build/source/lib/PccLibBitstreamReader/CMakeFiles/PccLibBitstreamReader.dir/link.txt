@@ -1,0 +1,2 @@
+/usr/bin/ar qc /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/lib/libPccLibBitstreamReader.a CMakeFiles/PccLibBitstreamReader.dir/source/PCCBitstreamReader.cpp.o
+/usr/bin/ranlib /home/abdellahchotta/ecopcc/mpeg-pcc-tmc2-probes/lib/libPccLibBitstreamReader.a

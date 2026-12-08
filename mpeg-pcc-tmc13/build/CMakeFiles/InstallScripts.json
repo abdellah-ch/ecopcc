@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc13/build/cmake_install.cmake",
+		"/home/abdellahchotta/ecopcc/mpeg-pcc-tmc13/build/tmc3/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
